@@ -142,6 +142,19 @@
             ]
           }
         ]
+      },
+      {
+        "matcher": "Artifact|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/run-if-present.py",
+              "outbound-banned.py"
+            ]
+          }
+        ]
       }
     ],
     "UserPromptSubmit": [
