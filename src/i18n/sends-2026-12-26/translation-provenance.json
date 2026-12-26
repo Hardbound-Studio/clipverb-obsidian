@@ -1,0 +1,189 @@
+{
+  "tool": "System/tools/translate_chain.py",
+  "schema": 1,
+  "made": "2026-12-26T15:57:28",
+  "prd": "System/PRDs/90-archive/PRD-P11-translation-chain-2026-10-28.md",
+  "source": {
+    "file": "en.json",
+    "sha256": "9505b5905abab6445494c413e74afce23e230e824c00d0c29deec55b82ad95ca"
+  },
+  "names": [
+    "Clipverb"
+  ],
+  "passes": {
+    "translate": "imported, by Claude, Project 15 session, 2026-12-26",
+    "review": "none (imported)",
+    "back": "haiku",
+    "compare": "opus"
+  },
+  "files": {
+    "es.json": {
+      "lang": "es",
+      "sha256": "ea3b27aa749ecc77e4f021d9440716e5c6ecdda4f1c069d8c24286f39172bebd",
+      "shipped": 2,
+      "held": 0
+    },
+    "fr.json": {
+      "lang": "fr",
+      "sha256": "5f274980bc10d1c2c3fa0423c17d61bac36abead4482b066a1532610a262154a",
+      "shipped": 2,
+      "held": 0
+    },
+    "ar.json": {
+      "lang": "ar",
+      "sha256": "eff891a17b31e0198895a6f1cced3d3f5faf18125f7b6f7418bd6d16298255a2",
+      "shipped": 2,
+      "held": 0
+    }
+  },
+  "strings": {
+    "es": {
+      "outcome.bad_code": {
+        "src_key": "outcome.bad_code",
+        "en_hash": "aa2174d30400ff459af46559d86c20cace41f364f6981016f89f947c9930fe41",
+        "target": "Clipverb no aceptó el código de vinculación. Cópialo de nuevo desde la pestaña Extensión del navegador de la app.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "Clipverb did not accept the pairing code. Copy it again from the app's Browser extension tab.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:26",
+          "target_hash": "54a393154f31091b48eb595881f8f36ff15afb5912a28148733d67bcb793c4f2"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      },
+      "settings.code.desc": {
+        "src_key": "settings.code.desc",
+        "en_hash": "1714cfffc6c1f693965d52c887b82eca3281b6f24389d8336fa83f35f7fff219",
+        "target": "En la app Clipverb, abre la pestaña Extensión del navegador, pulsa Copiar código de vinculación y pégalo aquí.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "In the Clipverb app, open the Browser extension tab, press Copy pairing code, and paste it here.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:26",
+          "target_hash": "79f0d69a6f76d786303294e1f27622f8d5d1d10e3b95508fc59dd3af57397f2a"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      }
+    },
+    "fr": {
+      "outcome.bad_code": {
+        "src_key": "outcome.bad_code",
+        "en_hash": "aa2174d30400ff459af46559d86c20cace41f364f6981016f89f947c9930fe41",
+        "target": "Clipverb n'a pas accepté le code d'association. Copiez-le à nouveau depuis l'onglet Extension de navigateur de l'application.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "Clipverb did not accept the pairing code. Copy it again from the app's Browser extension tab.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:26",
+          "target_hash": "f1d3917ad179cffa93d8561780fc3a24265f809e71ff39abd995f97531a19169"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      },
+      "settings.code.desc": {
+        "src_key": "settings.code.desc",
+        "en_hash": "1714cfffc6c1f693965d52c887b82eca3281b6f24389d8336fa83f35f7fff219",
+        "target": "Dans l'application Clipverb, ouvrez l'onglet Extension de navigateur et appuyez sur Copier le code d'association, puis collez-le ici.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "In the Clipverb app, open the Browser extension tab, press Copy pairing code, then paste it here.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:27",
+          "target_hash": "74324ae7c11e92f14d8f2bab5ab6160f3e1f1ba31f32d2feb067d8558152495b"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      }
+    },
+    "ar": {
+      "outcome.bad_code": {
+        "src_key": "outcome.bad_code",
+        "en_hash": "aa2174d30400ff459af46559d86c20cace41f364f6981016f89f947c9930fe41",
+        "target": "لم يقبل Clipverb رمز الإقران. انسخه مرة أخرى من تبويب إضافة المتصفح في التطبيق.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "Clipverb did not accept the pairing code. Copy it again from the app's Browser extension tab.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:27",
+          "target_hash": "e1315dbdad0e0acbbb513e05621fc4833a7dfb699735b24ec2560152f5cee338"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      },
+      "settings.code.desc": {
+        "src_key": "settings.code.desc",
+        "en_hash": "1714cfffc6c1f693965d52c887b82eca3281b6f24389d8336fa83f35f7fff219",
+        "target": "في تطبيق Clipverb، افتح تبويب إضافة المتصفح واضغط نسخ رمز الإقران، ثم الصقه هنا.",
+        "origin": "imported",
+        "author": "Claude, Project 15 session, 2026-12-26",
+        "back": "In the Clipverb app, open the Browser extension tab, press Copy pairing code, then paste it here.",
+        "back_model": "claude-haiku-5-5",
+        "compare": {
+          "verdict": "same"
+        },
+        "compare_model": "claude-opus-5-6",
+        "gate": {
+          "claims": "pass",
+          "compare": "pass",
+          "jev": "translation.faithful: faithful",
+          "held": "",
+          "at": "2026-12-26T15:57:27",
+          "target_hash": "46753a1fdfb3af65d73383973698cf82ffa1b22c87a65752c25ddfdf2a0d5a30"
+        },
+        "status": "shipped",
+        "made": "2026-12-26T15:57:28"
+      }
+    }
+  },
+  "import": {
+    "from": "../../../../chain-later/plug/imp",
+    "author": "Claude, Project 15 session, 2026-12-26"
+  }
+}

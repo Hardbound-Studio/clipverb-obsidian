@@ -20,21 +20,93 @@
   "files": {
     "ar.json": {
       "lang": "ar",
-      "sha256": "eded44d8ce1dfd38f4e3586bdb4edc707d5a14bed436227e428070b401a31799",
+      "sha256": "5b418f93f09242c987f23f4112fecbb0a91dc4c3f969a80699e412131ebe6c9a",
       "shipped": 28,
-      "held": 0
+      "held": 0,
+      "restamps": [
+        {
+          "from": "eded44d8ce1dfd38f4e3586bdb4edc707d5a14bed436227e428070b401a31799",
+          "made": "2026-12-26T15:58:48",
+          "also": [
+            "sends-2026-12-26/translation-provenance.json"
+          ]
+        }
+      ],
+      "replaced": {
+        "outcome.bad_code": {
+          "by": "outcome.bad_code",
+          "target": "لم يقبل Clipverb رمز الإقران. انسخه مرة أخرى من تبويب إضافة المتصفح في التطبيق.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        },
+        "settings.code.desc": {
+          "by": "settings.code.desc",
+          "target": "في تطبيق Clipverb، افتح تبويب إضافة المتصفح واضغط نسخ رمز الإقران، ثم الصقه هنا.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        }
+      },
+      "also_holds": [
+        "sends-2026-12-26/translation-provenance.json"
+      ]
     },
     "es.json": {
       "lang": "es",
-      "sha256": "46d128bfe0bb61a1fb8ae407fb626a3a28d960663c20c89fb0aebd89cd3b98f8",
+      "sha256": "6d743e77052fa3233db97a3f842752c1c065c7e656200b51b905380bcfdf2712",
       "shipped": 28,
-      "held": 0
+      "held": 0,
+      "restamps": [
+        {
+          "from": "46d128bfe0bb61a1fb8ae407fb626a3a28d960663c20c89fb0aebd89cd3b98f8",
+          "made": "2026-12-26T15:58:48",
+          "also": [
+            "sends-2026-12-26/translation-provenance.json"
+          ]
+        }
+      ],
+      "replaced": {
+        "outcome.bad_code": {
+          "by": "outcome.bad_code",
+          "target": "Clipverb no aceptó el código de vinculación. Cópialo de nuevo desde la pestaña Extensión del navegador de la app.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        },
+        "settings.code.desc": {
+          "by": "settings.code.desc",
+          "target": "En la app Clipverb, abre la pestaña Extensión del navegador, pulsa Copiar código de vinculación y pégalo aquí.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        }
+      },
+      "also_holds": [
+        "sends-2026-12-26/translation-provenance.json"
+      ]
     },
     "fr.json": {
       "lang": "fr",
-      "sha256": "09893686aa02ee526238a209ede6ed904126d3e567c4e2d9c69233b551ab0c2e",
+      "sha256": "01605d894eb715ba8145946140f80a123d0a79422730cc4346426a91957bf1a5",
       "shipped": 28,
-      "held": 0
+      "held": 0,
+      "restamps": [
+        {
+          "from": "09893686aa02ee526238a209ede6ed904126d3e567c4e2d9c69233b551ab0c2e",
+          "made": "2026-12-26T15:58:48",
+          "also": [
+            "sends-2026-12-26/translation-provenance.json"
+          ]
+        }
+      ],
+      "replaced": {
+        "outcome.bad_code": {
+          "by": "outcome.bad_code",
+          "target": "Clipverb n'a pas accepté le code d'association. Copiez-le à nouveau depuis l'onglet Extension de navigateur de l'application.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        },
+        "settings.code.desc": {
+          "by": "settings.code.desc",
+          "target": "Dans l'application Clipverb, ouvrez l'onglet Extension de navigateur et appuyez sur Copier le code d'association, puis collez-le ici.",
+          "job": "sends-2026-12-26/translation-provenance.json"
+        }
+      },
+      "also_holds": [
+        "sends-2026-12-26/translation-provenance.json"
+      ]
     }
   },
   "strings": {

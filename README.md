@@ -7,7 +7,7 @@ This plugin is free. It needs the Clipverb desktop app, a paid app with a 30-day
 ## Set up
 
 1. Install Clipverb and open it.
-2. In Clipverb, open the Browser fetcher tab and press Copy pairing code.
+2. In Clipverb, open the Browser extension tab and press Copy pairing code.
 3. In Obsidian, open Settings and find Clipverb under Community plugins. Paste the code into Pairing code and press Check. The line under it reads "Connected to Clipverb."
 4. Choose a mode. Captions only needs no key and no model. Captions + distill uses the provider and model chosen on the app's Captions + distill tab.
 
